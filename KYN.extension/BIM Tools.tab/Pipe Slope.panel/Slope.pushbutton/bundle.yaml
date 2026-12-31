@@ -1,0 +1,6 @@
+title: "Pipe\nSlope"
+tooltip: "Checks the slope of the sanitary and storm drainage pipes against editable minimums and lists the pipes that are too flat. On request, it colours them in one 3D view. No pipe is modified."
+author: AHMED177-code
+context: doc-project
+engine:
+  clean: true

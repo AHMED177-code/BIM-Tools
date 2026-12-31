@@ -1,0 +1,63 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="KYN - Pipe Slope" Width="540" SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen" ShowInTaskbar="False">
+    <StackPanel Margin="16">
+        <TextBlock Text="Settings of this check" FontSize="18" FontWeight="SemiBold"/>
+        <TextBlock Margin="0,4,0,12" TextWrapping="Wrap"
+                   Text="Sanitary and storm drainage pipes are checked. Vents are not. No pipe is modified; a coloured 3D view is offered after the report."/>
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="90"/>
+                <ColumnDefinition Width="40"/>
+                <ColumnDefinition Width="100"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="32"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Text="Size limit (up to and including)"/>
+            <TextBox x:Name="size_box" Grid.Row="0" Grid.Column="1" Height="24" VerticalContentAlignment="Center"/>
+            <TextBlock Grid.Row="0" Grid.Column="2" Margin="6,0,0,0" VerticalAlignment="Center" Text="mm"/>
+            <TextBlock x:Name="size_default" Grid.Row="0" Grid.Column="3" VerticalAlignment="Center" Foreground="#666666"/>
+
+            <TextBlock Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Text="Minimum slope up to the size limit"/>
+            <TextBox x:Name="small_box" Grid.Row="1" Grid.Column="1" Height="24" VerticalContentAlignment="Center"/>
+            <TextBlock Grid.Row="1" Grid.Column="2" Margin="6,0,0,0" VerticalAlignment="Center" Text="%"/>
+            <TextBlock x:Name="small_default" Grid.Row="1" Grid.Column="3" VerticalAlignment="Center" Foreground="#666666"/>
+
+            <TextBlock Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Text="Minimum slope above the size limit"/>
+            <TextBox x:Name="large_box" Grid.Row="2" Grid.Column="1" Height="24" VerticalContentAlignment="Center"/>
+            <TextBlock Grid.Row="2" Grid.Column="2" Margin="6,0,0,0" VerticalAlignment="Center" Text="%"/>
+            <TextBlock x:Name="large_default" Grid.Row="2" Grid.Column="3" VerticalAlignment="Center" Foreground="#666666"/>
+
+            <TextBlock Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Text="Tolerance (accepted shortfall)"/>
+            <TextBox x:Name="tolerance_box" Grid.Row="3" Grid.Column="1" Height="24" VerticalContentAlignment="Center"/>
+            <TextBlock Grid.Row="3" Grid.Column="2" Margin="6,0,0,0" VerticalAlignment="Center" Text="%"/>
+            <TextBlock x:Name="tolerance_default" Grid.Row="3" Grid.Column="3" VerticalAlignment="Center" Foreground="#666666"/>
+
+            <TextBlock Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Text="Short-pipe limit (second table)"/>
+            <TextBox x:Name="short_box" Grid.Row="4" Grid.Column="1" Height="24" VerticalContentAlignment="Center"/>
+            <TextBlock Grid.Row="4" Grid.Column="2" Margin="6,0,0,0" VerticalAlignment="Center" Text="mm"/>
+            <TextBlock x:Name="short_default" Grid.Row="4" Grid.Column="3" VerticalAlignment="Center" Foreground="#666666"/>
+        </Grid>
+
+        <TextBlock Margin="0,12,0,0" TextWrapping="Wrap"
+                   Text="The 1% minimum and the Quebec requirements are to be confirmed. The short-pipe limit is a display choice, not a code rule. A decimal comma or point is accepted."/>
+
+        <TextBlock x:Name="errors" Margin="0,12,0,0" TextWrapping="Wrap"
+                   Foreground="#B00020" Visibility="Collapsed"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button x:Name="cancel_button" Content="Cancel" Width="110" Height="32" Margin="0,0,8,0" IsCancel="True"/>
+            <Button x:Name="check_button" Content="Check" Width="130" Height="32" IsDefault="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

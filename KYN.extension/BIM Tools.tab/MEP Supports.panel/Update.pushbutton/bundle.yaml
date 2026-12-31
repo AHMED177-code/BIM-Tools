@@ -1,0 +1,6 @@
+title: "Update\nSupports"
+tooltip: "Makes the supports follow their pipes and slabs, with the settings used when they were placed. A preview shows what is moved, added, removed and left alone: nothing is changed before you confirm."
+author: AHMED177-code
+context: doc-project
+engine:
+  clean: true

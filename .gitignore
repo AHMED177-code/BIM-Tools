@@ -1,0 +1,37 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# C# / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+
+# Node
+node_modules/
+
+# Revit files (large) and automatic backups
+*.rvt
+*.rte
+*.[0-9][0-9][0-9][0-9].rfa
+*_backup/
+Revit_temp/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

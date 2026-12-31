@@ -1,0 +1,6 @@
+title: "MEP\nSupports"
+tooltip: "Places hanger supports along the selected pipes, with rods up to the slab above. A preview shows spacing, number and rod height first: nothing is changed before you confirm."
+author: AHMED177-code
+context: doc-project
+engine:
+  clean: true

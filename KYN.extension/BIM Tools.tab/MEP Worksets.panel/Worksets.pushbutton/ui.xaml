@@ -1,0 +1,57 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="KYN - MEP Worksets" Width="1120" Height="640"
+        MinWidth="820" MinHeight="420"
+        WindowStartupLocation="CenterScreen" ShowInTaskbar="False">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,12">
+            <TextBlock Text="Preview: nothing has been changed yet" FontSize="18" FontWeight="SemiBold"/>
+            <TextBlock Margin="0,4,0,0" TextWrapping="Wrap"
+                       Text="Tick the systems to sort. You can edit the name in the &quot;Workset&quot; column."/>
+        </StackPanel>
+
+        <DataGrid x:Name="grid" Grid.Row="1" AutoGenerateColumns="False"
+                  CanUserAddRows="False" CanUserDeleteRows="False"
+                  HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                  HorizontalGridLinesBrush="#DDDDDD" RowHeight="28">
+            <DataGrid.Columns>
+                <DataGridTemplateColumn Header="Sort" Width="60">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding [Include], Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="System type" Binding="{Binding [System]}" IsReadOnly="True" Width="2*"/>
+                <DataGridTemplateColumn Header="Workset (editable)" Width="2*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding [Target], Mode=TwoWay, UpdateSourceTrigger=LostFocus}"
+                                     VerticalContentAlignment="Center" BorderThickness="0,0,0,1"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Status" Binding="{Binding [Status]}" IsReadOnly="True" Width="75"/>
+                <DataGridTextColumn Header="To move" Binding="{Binding [Move]}" IsReadOnly="True" Width="75"/>
+                <DataGridTextColumn Header="Already OK" Binding="{Binding [Ok]}" IsReadOnly="True" Width="80"/>
+                <DataGridTextColumn Header="Left" Binding="{Binding [Left]}" IsReadOnly="True" Width="60"/>
+                <DataGridTextColumn Header="Note" Binding="{Binding [Note]}" IsReadOnly="True" Width="2*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock x:Name="summary" Grid.Row="2" Margin="0,12,0,0" TextWrapping="Wrap"/>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button x:Name="cancel_button" Content="Cancel" Width="110" Height="32" Margin="0,0,8,0" IsCancel="True"/>
+            <Button x:Name="apply_button" Content="Apply..." Width="130" Height="32"/>
+        </StackPanel>
+    </Grid>
+</Window>
