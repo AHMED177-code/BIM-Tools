@@ -37,7 +37,7 @@ from support_model import (Floors, REASON_UNREADABLE, read_levels,
 from support_ui import (check_document, link_list, safe, show_problems,
                         system_text)
 
-TITLE = u"KYN - MEP Supports"
+TITLE = u"BIM Tools - MEP Supports"
 MAX_ROWS = 200                 # longest table shown in the report
 NOT_CHANGED = u"The model was not modified."
 MODIFIED = (u"The model was modified. The tool did not save or synchronise it. "

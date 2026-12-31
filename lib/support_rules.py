@@ -656,6 +656,7 @@ def check_typed(label, text):
 # Where the thickness is kept in the model (Extensible Storage on the Project
 # Information). The same constants must be used to write it: never change them.
 STORAGE_GUID = "7b0e6c1a-3f52-4d8b-9a64-2c5e81d4f3a7"
+# The KYN_ names must never change: models already hold data stored under them
 STORAGE_SCHEMA_NAME = "KYN_Supports"
 # Kept as text, in mm, so no unit setting of the model can change it
 STORAGE_THICKNESS_FIELD = "SlabThicknessMm"

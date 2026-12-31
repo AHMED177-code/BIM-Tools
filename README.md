@@ -28,11 +28,22 @@ not tested yet.
 
 ## Installation
 
-Requirements: pyRevit. MEP Worksets also needs a model with worksharing enabled.
+Requirements: Revit and pyRevit. MEP Worksets also needs a model with worksharing enabled.
 
-1. Add this folder to the extension folders in the pyRevit settings.
-2. Reload pyRevit: the **BIM Tools** tab appears. Hold the pointer over a button to see its
-   animation.
+**With the pyRevit Extension Manager**
+
+1. In Revit, open the **pyRevit** tab, then **Extensions**.
+2. In **Git URL**, paste `https://github.com/AHMED177-code/BIM-Tools.git`. No token is needed.
+3. Click **Add and install**. The **BIM Tools** tab appears after pyRevit reloads.
+
+**By hand**
+
+1. Download this repository as a ZIP file and extract it.
+2. Rename the folder that contains `BIM Tools.tab` to `BIM-Tools.extension`.
+3. In the pyRevit settings, add the folder that contains `BIM-Tools.extension` to the custom
+   extension folders, then reload.
+
+Hold the pointer over a button to see its animation.
 
 ## MEP Worksets
 
@@ -58,7 +69,7 @@ Workset names follow the language of the system types in the model: a French
 model gives French names, an English model gives `PL_AL_DOMESTIC_COLD_WATER`.
 
 An equivalent workset already in the model (e.g. `PL_EAU_POTABLE_CHAUDE`) is
-reused. The rules can be edited at the top of `KYN.extension/lib/kyn_rules.py`.
+reused. The rules can be edited at the top of `lib/workset_rules.py`.
 
 ### Elements left in place
 

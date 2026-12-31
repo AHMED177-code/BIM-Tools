@@ -4,8 +4,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                "..", "KYN.extension", "lib"))
-import kyn_rules as r
+                                "..", "lib"))
+import workset_rules as r
 
 NAMES = [
     (u"M13 - Eau potable froide", "", u"PL_AL_EAU_POTABLE_FROIDE"),

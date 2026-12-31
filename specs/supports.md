@@ -19,7 +19,7 @@ that the supports match the products of the project.
   their distribution rights are not verified.
 - A family saved in Revit 2026 cannot be used in 2024 or 2025. Those versions need
   families saved in their own format or an older one.
-- Postponed: a simple KYN family in Revit 2024 format.
+- Postponed: a simple generic family in Revit 2024 format.
 
 ### 2. Choose the pipes and settings
 

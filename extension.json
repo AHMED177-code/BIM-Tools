@@ -1,0 +1,12 @@
+{
+    "type": "extension",
+    "rocket_mode_compatible": "False",
+    "name": "BIM-Tools",
+    "description": "MEP coordination in Revit: sorts elements into worksets by system, places and updates pipe supports, and checks drainage slopes",
+    "author": "AHMED_BIM.ai",
+    "author_profile": "https://github.com/AHMED177-code",
+    "url": "https://github.com/AHMED177-code/BIM-Tools.git",
+    "website": "https://github.com/AHMED177-code/BIM-Tools",
+    "image": "",
+    "dependencies": []
+}

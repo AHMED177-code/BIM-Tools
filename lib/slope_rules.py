@@ -15,7 +15,7 @@ from __future__ import division
 import math
 
 # The keyword helpers of the Worksets button, so the lists are not copied
-import kyn_rules as names
+import workset_rules as names
 
 # ---------------------------------------------------------------------------
 # SETTINGS: default values, which the user may change before each check
@@ -243,7 +243,7 @@ OTHER_CLASSIFICATIONS = [
     "FireProtectPreaction", "FireProtectOther",
 ]
 
-# Words that complete the lists of kyn_rules.py (capitals, no accents)
+# Words that complete the lists of workset_rules.py (capitals, no accents)
 VENT_WORDS = ["EVENT", "VENT"]
 # Words that only mean waste water. They win over words such as "domestique".
 WASTE_WORDS = ["EAUX_USEES", "EAU_USEE", "EAUX_VANNES", "EAUX_GRISES",

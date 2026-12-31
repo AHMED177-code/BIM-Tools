@@ -15,7 +15,7 @@ from pyrevit import DB, forms, revit, script
 
 import slope_rules as rules
 
-TITLE = u"KYN - Pipe Slope"
+TITLE = u"BIM Tools - Pipe Slope"
 MM_PER_FOOT = 304.8            # Revit stores every length in feet
 MAX_ROWS = 200                 # longest table shown in the report
 MAX_LINKS = 50                 # most links listed for one skip reason
@@ -513,7 +513,7 @@ def write_view(doc, wanted):
     view = find_view(doc)
     refresh = view is not None
     fill_id = solid_fill_id(doc)
-    transaction = DB.Transaction(doc, u"KYN - Slope check view")
+    transaction = DB.Transaction(doc, u"BIM Tools - Slope check view")
     error_text = u""                    # the details of an unexpected error
     try:
         transaction.Start()

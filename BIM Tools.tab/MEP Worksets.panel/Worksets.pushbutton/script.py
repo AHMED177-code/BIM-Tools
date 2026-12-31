@@ -15,9 +15,9 @@ from System.Data import DataTable
 
 from pyrevit import DB, forms, revit, script
 
-import kyn_rules as rules
+import workset_rules as rules
 
-TITLE = u"KYN - MEP Worksets"
+TITLE = u"BIM Tools - MEP Worksets"
 NO_SYSTEM = u"(no system)"
 PIPE_CATEGORIES = [
     DB.BuiltInCategory.OST_PipeCurves,        # pipes
@@ -336,7 +336,7 @@ def move_system(doc, elements, number, moved, failures):
                 except Exception as error:
                     problems.append((info["id"], u"{}".format(error)))
 
-        kept = run_transaction(doc, u"KYN - Move elements", set_workset)
+        kept = run_transaction(doc, u"BIM Tools - Move elements", set_workset)
         # A cancelled attempt is forgotten: its elements will be tried again
         if kept:
             moved.extend(done)
@@ -368,11 +368,11 @@ def apply_changes(doc, systems, choices):
                 numbers[target.upper()] = workset.Id.IntegerValue
                 created.append(target)
 
-    group = DB.TransactionGroup(doc, u"KYN - Sort MEP worksets")
+    group = DB.TransactionGroup(doc, u"BIM Tools - Sort MEP worksets")
     group.Start()
     try:
         # 1. The missing worksets
-        if not run_transaction(doc, u"KYN - Create worksets", create_worksets):
+        if not run_transaction(doc, u"BIM Tools - Create worksets", create_worksets):
             raise Exception(u"Revit refused to create the worksets.")
         # 2. The elements, one system after the other
         for system, target in sorted(choices.items()):

@@ -17,7 +17,7 @@ import support_placing as placing
 import support_rules as rules
 
 MM_PER_FOOT = 304.8            # Revit stores every length in feet
-TRANSACTION_NAME = u"KYN - Update supports"
+TRANSACTION_NAME = u"BIM Tools - Update supports"
 
 LOCKED_PINNED = u"A support is pinned"
 LOCKED_GROUP = u"A support is in a group"

@@ -37,7 +37,7 @@ from support_ui import (check_document, link_list, safe, show_problems,
 sys.path.append(os.path.dirname(__file__))
 import support_updating as updating
 
-TITLE = u"KYN - Update Supports"
+TITLE = u"BIM Tools - Update Supports"
 MAX_ROWS = 200                 # longest table shown in the report
 DELETED_PIPE = u"(deleted)"
 NOT_CHANGED = u"The model was not modified."

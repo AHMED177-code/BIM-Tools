@@ -17,7 +17,7 @@ from pyrevit import DB
 import support_rules as rules
 
 MM_PER_FOOT = 304.8            # Revit stores every length in feet
-TRANSACTION_NAME = u"KYN - Place supports"
+TRANSACTION_NAME = u"BIM Tools - Place supports"
 
 # Names of the instance parameters of the support families
 SIZE_PARAMETER = "Nom Radius"
